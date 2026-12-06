@@ -28,12 +28,7 @@
         }
      }
      &__enlace {
-        color: v.$blanco;
-        font-size: 1.4rem;
-        text-transform: uppercase;
-        &:hover{
-            color: v.$azul;
-        }
+        @include m.enlace;
      }
      &__contenido {
         padding-top: 10rem;
