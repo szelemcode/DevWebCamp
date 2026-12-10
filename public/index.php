@@ -4,6 +4,10 @@ require_once __DIR__ . '/../includes/app.php';
 
 use Controllers\AuthController;
 use Controllers\DashboardController;
+use Controllers\EventosController;
+use Controllers\PonentesController;
+use Controllers\RegalosController;
+use Controllers\RegistradosController;
 use MVC\Router;
 
 $router = new Router();
@@ -32,6 +36,11 @@ $router->get('/confirmar-cuenta', [AuthController::class, 'confirmar']);
 
 //Area de administracion
 $router->get('/admin/dashboard',[DashboardController::class,'index']);
+$router->get('/admin/ponentes',[PonentesController::class,'index']);
+$router->get('/admin/eventos',[EventosController::class,'index']);
+$router->get('/admin/eventos',[EventosController::class,'index']);
+$router->get('/admin/registrados',[RegistradosController::class,'index']);
+$router->get('/admin/regalos',[RegalosController::class,'index']);
 
 
 $router->comprobarRutas();
