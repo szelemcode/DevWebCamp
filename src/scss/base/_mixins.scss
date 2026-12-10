@@ -138,10 +138,14 @@
 }
 
 @mixin enlace {
+    //all: unset; elimina todos los estilos previamente definidos
     color: v.$blanco;
         font-size: 1.4rem;
         text-transform: uppercase;
+        background-color: transparent;
+        border: none;
         &:hover{
             color: v.$azul;
+            cursor: pointer;
         }
 }
