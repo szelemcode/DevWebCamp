@@ -8,7 +8,7 @@
             id="nombre"
             name="nombre"
             placeholder="Nombre Ponente"
-            value="<?php echo $ponente->nombre ?? '';?> "
+            value="<?php echo $ponente->nombre ?? '';?>"
         >
     </div>
     
@@ -20,7 +20,7 @@
             id="apellido"
             name="apellido"
             placeholder="Apellido Ponente"
-            value="<?php echo $ponente->apellido ?? '';?> "
+            value="<?php echo $ponente->apellido ?? '';?>"
         >
     </div>
 
@@ -32,7 +32,7 @@
             id="ciudad"
             name="ciudad"
             placeholder="Ciudad Ponente"
-            value="<?php echo $ponente->ciudad ?? '';?> "
+            value="<?php echo $ponente->ciudad ?? '';?>"
         >
     </div>
 
@@ -44,7 +44,7 @@
             id="pais"
             name="pais"
             placeholder="País Ponente"
-            value="<?php echo $ponente->pais ?? '';?> "
+            value="<?php echo $ponente->pais ?? '';?>"
         >
     </div>
     <div class="formulario__campo">
@@ -94,7 +94,7 @@
             class="formulario__input--sociales"
             name="redes[facebook]"
             placeholder="facebook"
-            value="<?php echo $ponente->facebook ?? '';?> "
+            value="<?php echo $ponente->facebook ?? '';?>"
         >
         </div>
     </div>
@@ -109,7 +109,7 @@
             class="formulario__input--sociales"
             name="redes[twitter]"
             placeholder="twitter"
-            value="<?php echo $ponente->twitter ?? '';?> "
+            value="<?php echo $ponente->twitter ?? '';?>"
         >
         </div>
     </div>
@@ -124,7 +124,7 @@
             class="formulario__input--sociales"
             name="redes[youtube]"
             placeholder="youtube"
-            value="<?php echo $ponente->youtube ?? '';?> "
+            value="<?php echo $ponente->youtube ?? '';?>"
         >
         </div>
     </div>
@@ -139,7 +139,7 @@
             class="formulario__input--sociales"
             name="redes[instagram]"
             placeholder="instagram"
-            value="<?php echo $ponente->instagram ?? '';?> "
+            value="<?php echo $ponente->instagram ?? '';?>"
         >
         </div>
     </div>
@@ -154,7 +154,7 @@
             class="formulario__input--sociales"
             name="redes[tiktok]"
             placeholder="tiktok"
-            value="<?php echo $ponente->tiktok ?? '';?> "
+            value="<?php echo $ponente->tiktok ?? '';?>"
         >
         </div>
     </div>
@@ -169,7 +169,7 @@
             class="formulario__input--sociales"
             name="redes[github]"
             placeholder="github"
-            value="<?php echo $ponente->github ?? '';?> "
+            value="<?php echo $ponente->github ?? '';?>"
         >
         </div>
     </div>
